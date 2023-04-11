@@ -37,3 +37,20 @@ motortest["Motor#nbsp;Test"]
   node_2 --> node_7
   node_2 --> node_8
 ```
+
+## **Startup(啟動) Test**
+
+### 測試參數定義
+
+#### `Pole Pairs`
+
+>![pole pairs](https://i.imgur.com/fnBMmBt.png)
+>
+>提供FG頻率換算RPM
+>
+> :bulb:RPM計算公式如下
+>
+> $$
+> RPM = \frac{FG\ Frequency(Hz)\ *\ 60}{Pole\ Pairs}
+> $$
+>![RPM Calculation](https://i.imgur.com/FeqiaYy.png)
