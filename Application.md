@@ -75,11 +75,9 @@ motortest["Motor#nbsp;Test"]
 
 >![1](https://i.imgur.com/j8vmImd.png)
 >![1](https://i.imgur.com/FPGrqZJ.png)
->:::info
 >:bulb: Max. Test Time是在量測到第一個FG才開始計算
 >
 >:bulb: FG消失1秒後如果馬達還有慣性續轉,可調整Motor Stop Delay.等馬達真正停轉後再開始下一次測試
->:::
 
 #### `Duty On/Off Stuff`
 
