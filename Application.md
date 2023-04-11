@@ -44,7 +44,7 @@ motortest["Motor#nbsp;Test"]
 
 #### `Pole Pairs`
 
->![pole pairs](https://i.imgur.com/fnBMmBt.png)
+>![image](https://user-images.githubusercontent.com/76684362/231037682-8d033187-9508-46c2-aeed-d618410c669b.png)
 >
 >提供FG頻率換算RPM
 >
@@ -53,4 +53,4 @@ motortest["Motor#nbsp;Test"]
 > $$
 > RPM = \frac{FG\ Frequency(Hz)\ *\ 60}{Pole\ Pairs}
 > $$
->![RPM Calculation](https://i.imgur.com/FeqiaYy.png)
+>![image](https://user-images.githubusercontent.com/76684362/231037754-f81cebbe-9f68-4e06-87a9-1ffd3fccfba4.png)
