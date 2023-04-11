@@ -53,4 +53,5 @@ motortest["Motor#nbsp;Test"]
 > $$
 > RPM = \frac{FG\ Frequency(Hz)\ *\ 60}{Pole\ Pairs}
 > $$
+
 >![image](https://user-images.githubusercontent.com/76684362/231037754-f81cebbe-9f68-4e06-87a9-1ffd3fccfba4.png)
