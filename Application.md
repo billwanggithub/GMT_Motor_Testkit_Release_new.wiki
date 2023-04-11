@@ -2,14 +2,6 @@
 
 *update: 2022.03.16*
 
-## Table of Contents
-
-:::spoiler
-
-[toc]
-
-:::
-
 ## **APP Download Link**
 
 [github v0.1.2.7:arrow_left:](https://github.com/billwanggithub/GMT_Motor_Testkit_Release_new/blob/570e5ca656ca2e2d25dbffb42402e4ff2824938b/APP/motor_testkit_v0.1.1.2.7z)
