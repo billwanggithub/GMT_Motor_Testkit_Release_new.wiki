@@ -97,15 +97,13 @@ motortest["Motor#nbsp;Test"]
 
 #### `Max. 1st FG Time/Start Stall Time`
 
->:::info
 >:bulb:==Start Stall Time==
->
 > 啟動時超過**Stall Time**時,尚未看到第一個FG變化,**會停止**本次測試跳到下一次測試
 >
 >:bulb:==Max. 1st FG Time==
 >
 >啟動時若第一個FG變化超過**Max. 1st FG Time**,**不會停止**本次測試,若error有勾選會記錄
->:::
+
 >![1](https://i.imgur.com/cyUqiir.png) ![1](https://i.imgur.com/TiLXdhE.png)
 
 #### `Running RPM error`
